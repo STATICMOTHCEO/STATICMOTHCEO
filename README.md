@@ -56,6 +56,6 @@
 
 ━━━━━━━━━━━━━━━━━━━━
 
-<img width="1600" height="663" alt="Screenshot_20261209-120041_YouTube" src="https://github.com/user-attachments/assets/bd5fdb13-fbf5-4790-9298-0322a5e673a7" />
+<img width="1600" height="666" alt="Screenshot_20261209-064810_YouTube" src="https://github.com/user-attachments/assets/c2a3bd00-248b-437e-9551-48d6b32031a1" />
 
 " 𝑰'𝒎 𝒖𝒔𝒆𝒅 𝒕𝒐 𝒈𝒊𝒗𝒊𝒏𝒈 𝒑𝒆𝒐𝒑𝒍𝒆 𝒐𝒓𝒅𝒆𝒓𝒔, 𝑰'𝒎 𝒂 𝑳𝒊𝒆𝒖𝒕𝒆𝒏𝒂𝒏𝒕. 𝑰 𝒅𝒐𝒏'𝒕 𝒈𝒆𝒕 𝒃𝒐𝒔𝒔𝒆𝒅 𝒂𝒓𝒐𝒖𝒏𝒅. "
