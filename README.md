@@ -1,6 +1,6 @@
 " 𝒀𝒐𝒖'𝒓𝒆 𝒔𝒕𝒓𝒐𝒏𝒈. 𝒀𝒐𝒖'𝒓𝒆 𝒂 𝒔𝒕𝒓𝒐𝒏𝒈 𝒍𝒊𝒕𝒕𝒍𝒆 𝒇𝒖𝒄𝒌𝒆𝒓. "
 
-<img width="720" height="395" alt="Screenshot_20261116-081222_Chrome" src="https://github.com/user-attachments/assets/d1b7858b-49e3-4105-a72f-ed66bcc32ecb" />
+<img width="1600" height="663" alt="Screenshot_20261209-120041_YouTube" src="https://github.com/user-attachments/assets/17447d8a-159b-41cc-9951-0ac994a01fbf" />
 
 ━━━━━━━━━━━━━━━━━━━━
 
@@ -56,6 +56,6 @@
 
 ━━━━━━━━━━━━━━━━━━━━
 
-<img width="720" height="487" alt="Screenshot_20261116-081310_Chrome" src="https://github.com/user-attachments/assets/425277bc-799e-4784-862d-4d476c4cab66" />
+<img width="1600" height="663" alt="Screenshot_20261209-120041_YouTube" src="https://github.com/user-attachments/assets/bd5fdb13-fbf5-4790-9298-0322a5e673a7" />
 
 " 𝑰'𝒎 𝒖𝒔𝒆𝒅 𝒕𝒐 𝒈𝒊𝒗𝒊𝒏𝒈 𝒑𝒆𝒐𝒑𝒍𝒆 𝒐𝒓𝒅𝒆𝒓𝒔, 𝑰'𝒎 𝒂 𝑳𝒊𝒆𝒖𝒕𝒆𝒏𝒂𝒏𝒕. 𝑰 𝒅𝒐𝒏'𝒕 𝒈𝒆𝒕 𝒃𝒐𝒔𝒔𝒆𝒅 𝒂𝒓𝒐𝒖𝒏𝒅. "
